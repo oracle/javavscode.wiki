@@ -1,1 +1,3 @@
-Welcome to the javavscode wiki!
+Welcome to the Oracle Java VSCode extension wiki!
+
+* [Java formatting preferences](https://github.com/oracle/javavscode/wiki/Java-formatting-preferences)
