@@ -16,6 +16,6 @@ Follow the steps given below to setup the custom formatter preferences:
      `"jdk.format.settingsPath": "PATH_TO_EXPORTED_NETBEANS_FORMAT_PREFERENCES_ZIP"`
 7. You might also need to make sure that "Editor: Default Formatter" is set to "null" in your VS Code Settings (Ctrl+,).
 
-Your custom Java formatting preferences should now be honoured by the "Java Platform Support" extension in VS Code.
+Your custom Java formatting preferences should now be honoured by the "Oracle Java" extension in VS Code.
 
 While it may not be the perfect solution, performing this task should be a one-time requirement, unless you find yourself regularly adjusting your formatter settings. 
