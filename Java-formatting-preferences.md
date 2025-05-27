@@ -2,7 +2,7 @@
 Follow the steps given below to setup the custom formatter preferences:
 1. Install NetBeans.
 2. Configure your Java formatting preferences in NetBeans: \
-     Menu: Tools | Options | Editor | Formatting \
+     Menu: Apache Netbeans | Settings... | Editor | Formatting \
      In the "Language" drop-down: Choose "Java"
 3. Press "Export" button (lower left corner)
 4. Check the "Editor" and "Formatting" checkboxes.
