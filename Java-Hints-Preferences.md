@@ -10,7 +10,7 @@ Follow the steps given below to setup the custom hints preferences:
 4. Set the `jdk.hints.preferences` setting in VS Code: \
      In VS Code, open the "Command Palette" (Ctrl+Shift+P) \
      Type "Preferences: Open User Settings (JSON)" \
-     Set the following property: \
+     Set the following property:
 
      `"jdk.hints.preferences": "PATH_TO_EXPORTED_NETBEANS_HINTS_PREFERENCES_XML"`
 
