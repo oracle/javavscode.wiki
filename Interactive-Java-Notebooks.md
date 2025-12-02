@@ -1,3 +1,24 @@
+<!--
+    Copyright (c) 2025, Oracle and/or its affiliates.
+
+    Licensed to the Apache Software Foundation (ASF) under one
+    or more contributor license agreements.  See the NOTICE file
+    distributed with this work for additional information
+    regarding copyright ownership.  The ASF licenses this file
+    to you under the Apache License, Version 2.0 (the
+    "License"); you may not use this file except in compliance
+    with the License.  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing,
+    software distributed under the License is distributed on an
+    "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+    KIND, either express or implied.  See the License for the
+    specific language governing permissions and limitations
+    under the License.
+
+-->
 # Using Interactive Java Notebooks
 
 ## What is an Interactive Java Notebook?
@@ -8,7 +29,7 @@ Interactive Java Notebooks (IJNB) bring code and narrative together in a single,
 - Beyond being great REPLs, notebooks are also excellent storytelling tools. You can mix explanations, images, math, and code to communicate ideas to teammates or the broader community.
 - While Jupyter is the most popular notebook format, primarily known for Python, it also supports other languages via kernels. A Java kernel, such as the Java extension's IJNB Kernel, lets you run Java code inside the same notebook experience. VS Code has native notebook support and can host Java notebooks through a compatible Java kernel and the standard notebook UI.
 - Download [some samples](https://github.com/oracle/javavscode/blob/main/samples/notebooks) of Interactive Java Notebooks and open them in VS Code to get started.<br/>
-![LearningSample.ijnb](../images/notebook/learning-sample.png)
+![LearningSample.ijnb](https://github.com/oracle/javavscode/wiki/images/notebook/learning-sample.png)
 
 ---
 
@@ -27,9 +48,9 @@ Creating your first notebook is just a command away. You can start with a blank 
 
 ### Create
 - Open the Command Palette and run "**Java: Create New Notebook...**".<br/>
-![Java: Create New Notebook](../images/notebook/create-new.png)
+![Java: Create New Notebook](https://github.com/oracle/javavscode/wiki/images/notebook/create-new.png)
 - You’ll be prompted to choose a location and filename; the default extension is .ijnb. Pick a meaningful name and location within your workspace so it’s easy to version and share later.<br/>
-![Java Create Notebook animation](../images/notebook/create-new.gif)
+![Java Create Notebook animation](https://github.com/oracle/javavscode/wiki/images/notebook/create-new.gif)
 
 ### Open
 If you already have a notebook, opening it is just like any other file. Notebooks are portable and can live alongside your project code, examples, and documentation.
@@ -43,9 +64,9 @@ If opening the file in another tool that doesn’t recognize .ijnb, you can temp
 Every notebook runs through a kernel — the engine that executes your code. Selecting the Java kernel ensures your cells are compiled and run as Java, and that Java-specific features are enabled.
 
 - Use the kernel picker (top-right of the notebook) and choose your Java kernel (e.g., IJNB). The code cell language will follow the selected kernel.<br/>
-![Notebook main toolbar with IJNB Kernel](../images/notebook/new-empty.png)
+![Notebook main toolbar with IJNB Kernel](https://github.com/oracle/javavscode/wiki/images/notebook/new-empty.png)
 - You may even do this for files with an .ipynb extension that contain Java code cells. This is helpful when sharing with users of other tools while still working in VS Code.<br/>
-![Learning sample with ipynb extension](../images/notebook/learning-sample-ipynb.png)
+![Learning sample with ipynb extension](https://github.com/oracle/javavscode/wiki/images/notebook/learning-sample-ipynb.png)
 
 ---
 
@@ -54,7 +75,7 @@ Notebooks let you move seamlessly between executable code and explanatory text. 
 
 ### Add cells
 Use the `+ Code` or `+ Markdown` buttons in the main toolbar or a cell's hover toolbar to add a code or markdown cell. This keeps your workflow lightweight — write a bit, run a bit, explain a bit.<br/>
-![Add markdown cell](../images/notebook/add-cell.png)  
+![Add markdown cell](https://github.com/oracle/javavscode/wiki/images/notebook/add-cell.png)  
 When in command mode i.e. non-editing mode, you may also press `A` (add above) or `B` (add below), to add a cell.
 
 ### Cell modes
@@ -70,7 +91,7 @@ Switching between edit and command modes helps you alternate between typing cont
 Line numbers are useful for teaching, code reviews, and debugging small snippets. Toggle them when you need a bit more context.
 
 Toggle display of line numbers per cell with the "**Show Cell Line Numbers**" command or cell toolbar menu.<br/>
-![Show line numbers in cells](../images/notebook/show-cell-line-num.png)
+![Show line numbers in cells](https://github.com/oracle/javavscode/wiki/images/notebook/show-cell-line-num.png)
 
 ### Save
 Frequent saves protect your work and preserve outputs for others to see exactly what you saw when you ran the notebook.
@@ -84,7 +105,7 @@ Running cells is the heart of the notebook experience. Execute a single step to 
 
 ### Run a cell
 Click the Run icon to the left of a cell. This executes just the selected cell, leaving the rest untouched — perfect for iteration and focused debugging.<br/> 
-![Run cell](../images/notebook/run-cell.png)  
+![Run cell](https://github.com/oracle/javavscode/wiki/images/notebook/run-cell.png)  
 Shortcuts that may be used are:
 - `Ctrl+Enter` runs the current cell
 - `Shift+Enter` runs and inserts a new cell below (focus moves)
@@ -94,24 +115,24 @@ Shortcuts that may be used are:
 When you are ready to validate larger sections or the entire notebook, use the built-in actions to run sequences of cells.
 
 Use **Run All** from the main toolbar, or, **Run All Above**, **Run All Below** from the cell toolbar to execute multiple code cells.<br/>
-![Run All toolbar](../images/notebook/run-all-toolbar.png)
+![Run All toolbar](https://github.com/oracle/javavscode/wiki/images/notebook/run-all-toolbar.png)
 
 ### Stop execution
 Sometimes a cell may take longer than expected, or you realize you need to adjust the code. You can safely interrupt execution without closing the notebook.
 
 - Use the **Stop Execution** button in the main notebook toolbar to interrupt the currently running code cell.<br/>
-![Stop Execution toolbar](../images/notebook/stop-execution-toolbar.png) <br/> 
+![Stop Execution toolbar](https://github.com/oracle/javavscode/wiki/images/notebook/stop-execution-toolbar.png) <br/> 
 - Alternatively, use the **Stop Cell Execution** icon to the left of that cell. This is convenient when you are focused on a specific cell and want to halt just that run.<br/>
-![Stop Cell gutter](../images/notebook/stop-cell-gutter.png)
+![Stop Cell gutter](https://github.com/oracle/javavscode/wiki/images/notebook/stop-cell-gutter.png)
 
 ### Go To execution
 Large notebooks can have many cells. These navigation helpers make it easy to jump straight to what is currently running or where things last failed.
 
 Use the **Go To** button in the main notebook toolbar to quickly navigate to the:
 - Currently running code cell<br/>
-![Goto running](../images/notebook/goto-running-cell-toolbar.png) 
+![Goto running](https://github.com/oracle/javavscode/wiki/images/notebook/goto-running-cell-toolbar.png) 
 - Last stopped or failed cell<br/>
-![Goto failed](../images/notebook/goto-failed-cell-toolbar.png)
+![Goto failed](https://github.com/oracle/javavscode/wiki/images/notebook/goto-failed-cell-toolbar.png)
 
 ---
 
@@ -127,11 +148,11 @@ As notebooks grow, it helps to organize, reorder, and quickly find content. VS C
 Use headings to structure your narrative into logical sections. This improves readability and lets you operate on related groups of cells.
 
 - Use Markdown header levels to divide the notebook into sections and sub-sections.<br/>
-![Edit markdown headers](../images/notebook/markdown-headers-edit.png)
+![Edit markdown headers](https://github.com/oracle/javavscode/wiki/images/notebook/markdown-headers-edit.png)
 - The Outline view shows this organization.<br/>
-![View markdown sections](../images/notebook/markdown-headers-view.png)
+![View markdown sections](https://github.com/oracle/javavscode/wiki/images/notebook/markdown-headers-view.png)
 - Use "**Run Cells in Section**" on the Markdown header section menu (or via the Outline view or Sticky Scroll) to run all cells grouped under that section.<br/>
-![Run cells in section](../images/notebook/run-in-section-toolbar.png)
+![Run cells in section](https://github.com/oracle/javavscode/wiki/images/notebook/run-in-section-toolbar.png)
 - Enable the setting "**Notebook > Outline: Show Code Cells**" to include code cells in the Outline view.
 
 ### Search
@@ -146,7 +167,7 @@ Outputs and inputs are integral to how notebooks communicate results and interac
 
 ### Output display
 Outputs from running code cells are shown directly below each cell.<br/>
-![Run outputs](../images/notebook/run-outputs.png)
+![Run outputs](https://github.com/oracle/javavscode/wiki/images/notebook/run-outputs.png)
 
 ### Persisting results
 If you want others to see the same results you saw when running the notebook, save the file with outputs intact. This is especially useful for reviews, demos, and teaching.
@@ -157,15 +178,15 @@ Save the notebook (including outputs) with **File > Save** or `Ctrl/Cmd+S`. This
 Sometimes you want to start fresh or reduce noise in version control. Clearing outputs removes the rendered results but leaves your code unchanged.
 
 - Use the main Notebook toolbar to clear all cell outputs. This removes displayed results without changing the code.<br/>
-![Main toolbar](../images/notebook/run-all-toolbar.png)
+![Main toolbar](https://github.com/oracle/javavscode/wiki/images/notebook/run-all-toolbar.png)
 - You may also clear outputs of individual cells using the cell's left menu or `Alt/Option+Delete`.<br/>
-![Cell clear output](../images/notebook/run-clear-output.png)
+![Cell clear output](https://github.com/oracle/javavscode/wiki/images/notebook/run-clear-output.png)
 
 ### User input
 Some examples prompt the user (e.g., reading from `stdin`). VS Code surfaces an input box so you can provide values without leaving the notebook.
 
 If a code cell requires user input (for example, reading from `stdin`), an input box opens in the search bar at the top of VS Code when the cell runs. Type your input and press `Enter` to continue execution.<br/>
-![Run inputs](../images/notebook/run-inputs.png)
+![Run inputs](https://github.com/oracle/javavscode/wiki/images/notebook/run-inputs.png)
 
 ---
 
@@ -186,9 +207,9 @@ When a notebook lives alongside your code, it can seamlessly reuse your project�
 
 - When you open or create a Java notebook inside a workspace folder that contains a Java project, the notebook automatically loads classes, dependencies, and settings from that project. This is called the *project context*.
 - Thus, documentation for your Java projects can be in the form of Interactive Java Notebooks.<br/>
-![Project Context animation](../images/notebook/project-context.gif)
+![Project Context animation](https://github.com/oracle/javavscode/wiki/images/notebook/project-context.gif)
 - Use the **Project Context** button in the notebook toolbar to view the current project context or switch to a different project in your workspace.<br/>
-![Main toolbar](../images/notebook/main-toolbar.png)
+![Main toolbar](https://github.com/oracle/javavscode/wiki/images/notebook/main-toolbar.png)
 - By default, classpaths, modulepaths, and available modules come from the selected project context. You can override these with the Java notebook configuration settings listed below.
 
 ---
@@ -202,7 +223,7 @@ You can tailor how notebooks resolve classes and modules, or enable advanced lan
 - **Jdk › Notebook: Enablepreview** (`jdk.notebook.enablepreview`): Enable the use of Java preview features in Java notebooks.
 - **Jdk › Notebook: Implicitimports** (`jdk.notebook.implicitimports`): List of elements to implicitly import in Java notebooks. Defaults to star-imports of `java.util`, `java.io` and `java.math` packages, when empty.
 
-![Notebook settings](../images/notebook/settings.png)
+![Notebook settings](https://github.com/oracle/javavscode/wiki/images/notebook/settings.png)
 
 ---
 
