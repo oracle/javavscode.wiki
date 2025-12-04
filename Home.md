@@ -23,7 +23,7 @@
 Welcome to the wiki of the Oracle Java extension for VS Code
 
 ## Tips
-- [VS Code tips](https://github.com/oracle/javavscode/wiki/VSCode-Tips)
+- [VS Code tips](https://github.com/oracle/javavscode/wiki/VS-Code-Tips)
 
 ## Guides
 - [Interactive Java notebooks](https://github.com/oracle/javavscode/wiki/Interactive-Java-Notebooks)
