@@ -58,6 +58,8 @@ If you already have a notebook, opening it is just like any other file. Notebook
 Use the File Explorer to open an existing .ijnb in VS Code.  
 If opening the file in another tool that doesn’t recognize .ijnb, you can temporarily rename to .ipynb for compatibility, then rename back after editing.
 
+**Note**: Existing .ipynb notebooks with Jupyter *nbformat* version **4.5 and above** are supported in the extension. Older notebooks may easily be re-saved to a newer format version in a Jupyter IDE using an upgraded version of the [*nbformat*](https://github.com/jupyter/nbformat) library.
+
 ---
 
 ## Select the Java kernel
@@ -199,6 +201,7 @@ Notebooks are portable artifacts you can commit to source control, attach to iss
 - Tips:
     - Consider clearing large outputs before sharing to reduce file size and avoid rendering issues in other tools.
     - If recipients edit and return the file, you can rename it back to .ijnb for your workflow.
+    - **Note**: Existing .ipynb notebooks with Jupyter *nbformat* version **4.5 and above** are supported in the extension. Older notebooks may easily be re-saved to a newer format version in a Jupyter IDE using an upgraded version of the [*nbformat*](https://github.com/jupyter/nbformat) library.
 
 ---
 
