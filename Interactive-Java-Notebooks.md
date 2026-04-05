@@ -223,8 +223,9 @@ You can tailor how notebooks resolve classes and modules, or enable advanced lan
 - **Jdk › Notebook: Classpath** (`jdk.notebook.classpath`): The specific class-paths for use in Java notebooks. Defaults to class-paths of the project context, when empty.
 - **Jdk › Notebook: Modulepath** (`jdk.notebook.modulepath`): The specific module-paths for use in Java notebooks. Defaults to module-paths of the project context, when empty.
 - **Jdk › Notebook: Addmodules** (`jdk.notebook.addmodules`): The specific modules for use in Java notebooks. Defaults to modules of the project context, when empty.
-- **Jdk › Notebook: Enablepreview** (`jdk.notebook.enablepreview`): Enable the use of Java preview features in Java notebooks.
-- **Jdk › Notebook: Implicitimports** (`jdk.notebook.implicitimports`): List of elements to implicitly import in Java notebooks. Defaults to star-imports of `java.util`, `java.io` and `java.math` packages, when empty.
+- **Jdk › Notebook: Enable Preview** (`jdk.notebook.enablepreview`): Enable the use of Java preview features in Java notebooks.
+- **Jdk › Notebook: Implicit Imports** (`jdk.notebook.implicitimports`): List of elements to implicitly import in Java notebooks. Defaults to star-imports of `java.util`, `java.io` and `java.math` packages, when empty.
+- **Jdk › Notebook: Vm Options** (`jdk.notebook.vmOptions`): The specific Java VM options for use in Java notebooks. These options are added in addition to the project configuration, including class-path, module-path, preview features, and added modules.
 
 ![Notebook settings](https://github.com/oracle/javavscode/wiki/images/notebook/settings.png)
 
